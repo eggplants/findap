@@ -1,5 +1,7 @@
 # <ins>Findap</ins>
 
+[![ci](https://github.com/eggplants/findap/actions/workflows/ci.yml/badge.svg)](https://github.com/eggplants/findap/actions/workflows/ci.yml) [![release](https://github.com/eggplants/findap/actions/workflows/release.yml/badge.svg)](https://github.com/eggplants/findap/actions/workflows/release.yml)
+
 An Android app that finds where a Wi-Fi access point is: pick one from the scan, walk around,
 and Findap works out its place from how its signal changes along your path.
 
