@@ -1,9 +1,33 @@
-# <ins>Findap</ins>
+# <img src="fastlane/metadata/android/en-US/images/icon.png" alt="logo" width="48" align="top"> <ins>Findap</ins>
 
-[![ci](https://github.com/eggplants/findap/actions/workflows/ci.yml/badge.svg)](https://github.com/eggplants/findap/actions/workflows/ci.yml) [![release](https://github.com/eggplants/findap/actions/workflows/release.yml/badge.svg)](https://github.com/eggplants/findap/actions/workflows/release.yml)
+[![ci][ci-badge]][ci] [![release][release-badge]][release] [![GitHub Release][gh-release-badge]][gh-release]
+
+[ci-badge]: <https://github.com/eggplants/findap/actions/workflows/ci.yml/badge.svg>
+[ci]: <https://github.com/eggplants/findap/actions/workflows/ci.yml>
+[release-badge]: <https://github.com/eggplants/findap/actions/workflows/release.yml/badge.svg>
+[release]: <https://github.com/eggplants/findap/actions/workflows/release.yml>
+[gh-release-badge]: <https://img.shields.io/github/v/release/eggplants/findap?color=white>
+[gh-release]: <https://github.com/eggplants/findap/releases/latest>
+
+[<img
+  src="https://f-droid.org/badge/get-it-on.png"
+  alt="Get it on F-Droid"
+  height="80" />
+](
+  <https://egpl.dev/findap/fdroid/repo?fingerprint=DF61E4848B4DF9AD95E9CB56D9E4EBE21A2E3102F7CC103AADB6868FB73EF26C>
+)
 
 An Android app that finds where a Wi-Fi access point is: pick one from the scan, walk around,
 and Findap works out its place from how its signal changes along your path.
+
+<p>
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" alt="Access points" width="20%">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" alt="Walking in a straight line" width="20%">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" alt="Estimate" width="20%">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" alt="Estimate, dark theme" width="20%">
+</p>
+
+<sub>The screenshots are drawn from made-up scans and a made-up walk (`mise run screenshots`).</sub>
 
 ## Features
 
@@ -39,6 +63,22 @@ RSSI wanders by ±5 dB or more with the way you hold the phone, your body and re
 walls and floors weaken the signal more than distance does. Expect "this room" or "within a few
 metres", not the exact spot. Steps are counted with a fixed length (set it in the settings), and
 the heading drifts slowly over minutes.
+
+## Install
+
+Add the F-Droid repository with the badge above, or its address in the F-Droid app:
+
+```text
+https://egpl.dev/findap/fdroid/repo
+```
+
+Its fingerprint, the SHA-256 of the release key's certificate:
+
+```text
+DF61E4848B4DF9AD95E9CB56D9E4EBE21A2E3102F7CC103AADB6868FB73EF26C
+```
+
+The APKs are also attached to the [GitHub releases](https://github.com/eggplants/findap/releases).
 
 ## Development
 
@@ -87,7 +127,10 @@ mise run build:release
 git tag vX.Y.Z-N -m ... && git push origin vX.Y.Z-N
 ```
 
-The release workflow attaches `findap-<version>.apk`, its `SHA256SUMS` and R8's mapping.
+The release workflow attaches `findap-<version>.apk`, its `SHA256SUMS` and R8's mapping. Add
+`fastlane/metadata/android/{en-US,ja-JP}/changelogs/<versionCode>.txt` (500 characters at most)
+before the tag: the F-Droid repository on GitHub Pages is rebuilt from the release once it is
+published, and shows that file as what is new.
 
 ## License
 

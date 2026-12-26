@@ -80,17 +80,59 @@ As in godlo and maydo: `versionName` / `versionCode` come from the latest
 the code by hand on every tag. CI (`.github/workflows/ci.yml`) runs `mise run ci` on pushes to
 `master`, tags and PRs. Pushing such a tag runs `.github/workflows/release.yml`, which signs with
 the `FINDAP_*` secrets and attaches `findap-<version>.apk`. Actions are pinned to full commit
-SHAs (`mise run pin`). There is no F-Droid recipe, fastlane listing or Pages repository yet;
-godlo's and maydo's are the model when one is added. Dependencies must stay free software.
-The GitHub repository's settings (description, topics, labels, merging, security, Actions) are
-in `gh-infra.yaml`, applied with `gh infra apply` (the `babarot/gh-infra` extension).
+SHAs (`mise run pin`). Dependencies must stay free software: no Google Play services or
+Firebase (the license list is AboutLibraries). The GitHub repository's settings (description,
+homepage, topics, labels, merging, security, Actions, Pages) are in `gh-infra.yaml`, applied
+with `gh infra apply` (the `babarot/gh-infra` extension).
+
+### F-Droid
+
+The store listing is in `fastlane/metadata/android/<locale>/` (en-US and ja-JP), which F-Droid
+reads from the tagged commit; add `changelogs/<versionCode>.txt` (500 characters at most) to both
+for every tag. `fdroid/metadata/io.github.eggplants.findap.yml` is the recipe for fdroiddata, as
+godlo's: no NDK and no prebuilt code, so a plain `gradle: [yes]` build, with `-Pfindap.noDirty`
+because F-Droid edits the checkout and `-dirty` would change the versionName. Move its `Builds`
+entry and `CurrentVersion*` to the latest tag. It has no AntiFeatures: the app has no network
+access at all.
+
+The icon (`images/icon.png`, 512 px: the adaptive icon's inner 72 dp on its background) and the
+phone screenshots (`images/phoneScreenshots/`, 1080 x 2400) are drawn by Robolectric, not taken
+on a device: `mise run screenshots` runs `screenshots/StoreScreenshots.kt` with
+`-Pfindap.screenshots`, which records them with Roborazzi straight into fastlane/. The screens
+are the stateless `ApListContent` and `HuntContent` (the `*Screen` functions only collect state
+and pass it on), fed with made-up scans and a made-up walk whose estimate comes from the real
+`ApLocator`. Other test runs exclude that package: it is slow, and Robolectric downloads an
+Android image. Re-run it after a visible change to those screens.
+
+### Self-hosted F-Droid repository
+
+`.github/workflows/pages.yml` publishes `fdroid/repo` on GitHub Pages next to the README
+rendered as HTML (the site is on the custom domain `egpl.dev/findap`; the Pages source must be
+"GitHub Actions", `pages.build_type: workflow` in `gh-infra.yaml`). It is godlo's workflow:
+
+- A Pages site is deployed whole, so both are built in one job. It runs on pushes to the files it
+  reads (README, `fastlane/metadata/android/`, `fdroid/metadata/`) and when `release.yml`
+  completes (`workflow_run`: the release is created with `GITHUB_TOKEN`, which starts no
+  workflow, so there is no `release` trigger).
+- It downloads the latest release's APK, checked against its `SHA256SUMS`, and builds none.
+- `fdroid update` (fdroidserver from PyPI with pipx, pinned in the workflow) signs the index with
+  the release key, the same `FINDAP_KEYSTORE_*` secrets. The repository's fingerprint is
+  therefore the APK's certificate SHA-256, which the README's badge carries
+  (`DF61E484...3EF26C`); it changes only with the key. The passwords reach fdroid through
+  `{env: ...}` in `config.yml`, never on disk.
+- The static fields come from the recipe minus `Builds` and `CurrentVersion*`, which are written
+  from the tag: a `CurrentVersionCode` below the APK's makes F-Droid offer it as a beta only, and
+  `whatsNew` needs a `Builds` entry for it. Texts, screenshots and changelogs are fastlane's.
+- `repo_url` is forced to `https://`: `configure-pages` reports `http://` while "Enforce HTTPS"
+  is off, and the URL is baked into the signed index.
 
 ## Testing conventions
 
 JVM unit tests in `app/src/test/java/io/github/eggplants/findap/` cover the pure logic:
 `ApLocator` on synthetic walks (with and without noise, and its refusals), `HuntSession`'s
 deduplication and timing, `StepDetector` on synthetic accelerations, `headingOf`, `Track`,
-channels. There are no instrumented tests.
+channels. There are no instrumented tests. `screenshots/` is not a test but the store images
+(see F-Droid above), left out of `mise run test` and CI.
 
 On the emulator the virtual access point `AndroidWifi` is the only one, its RSSI never changes,
 and the virtual sensors can be driven from the console: `adb emu sensor set acceleration 0:0:15`
