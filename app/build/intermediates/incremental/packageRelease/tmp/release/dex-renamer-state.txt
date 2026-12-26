@@ -1,0 +1,4 @@
+#Sat Dec 26 08:42:30 JST 2026
+base.0=/Users/eggplants/prog/findap/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

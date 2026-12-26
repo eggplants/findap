@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "io.github.eggplants.findap.app-debug-41:/xml_data_extraction_rules.xml.flat",
+        "source": "io.github.eggplants.findap.app-main-43:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "io.github.eggplants.findap.app-debug-41:/xml__generated_res_locale_config.xml.flat",
+        "source": "io.github.eggplants.findap.app-localeConfig-37:/xml/_generated_res_locale_config.xml"
+    },
+    {
+        "merged": "io.github.eggplants.findap.app-debug-41:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "io.github.eggplants.findap.app-main-43:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "io.github.eggplants.findap.app-debug-41:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "io.github.eggplants.findap.app-main-43:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "io.github.eggplants.findap.app-debug-41:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "io.github.eggplants.findap.app-main-43:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "io.github.eggplants.findap.app-debug-41:/xml_backup_rules.xml.flat",
+        "source": "io.github.eggplants.findap.app-main-43:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "io.github.eggplants.findap.app-debug-41:/raw_aboutlibraries.json.flat",
+        "source": "io.github.eggplants.findap.app-debug-36:/raw/aboutlibraries.json"
+    },
+    {
+        "merged": "io.github.eggplants.findap.app-debug-41:/xml-v35__generated_res_locale_config.xml.flat",
+        "source": "io.github.eggplants.findap.app-localeConfig-37:/xml-v35/_generated_res_locale_config.xml"
+    }
+]

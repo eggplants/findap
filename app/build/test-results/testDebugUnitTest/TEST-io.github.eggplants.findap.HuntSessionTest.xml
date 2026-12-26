@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.eggplants.findap.HuntSessionTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-25T23:46:36.296Z" hostname="harunas-MacBook-Pro.local" time="0.002">
+  <properties/>
+  <testcase name="connectedReadingsComeAtMostEveryTwoSeconds" classname="io.github.eggplants.findap.HuntSessionTest" time="0.0"/>
+  <testcase name="trends" classname="io.github.eggplants.findap.HuntSessionTest" time="0.001"/>
+  <testcase name="placesAReadingWhereTheUserWasWhenItWasHeard" classname="io.github.eggplants.findap.HuntSessionTest" time="0.0"/>
+  <testcase name="countsAReadingOnceAndOnlyAfterTheStart" classname="io.github.eggplants.findap.HuntSessionTest" time="0.001"/>
+  <testcase name="headingIsRelativeToTheFirst" classname="io.github.eggplants.findap.HuntSessionTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.eggplants.findap.MotionTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-25T23:46:36.299Z" hostname="harunas-MacBook-Pro.local" time="0.0">
+  <properties/>
+  <testcase name="headingOfAnUprightPhoneIsWhereItsBackPoints" classname="io.github.eggplants.findap.MotionTest" time="0.0"/>
+  <testcase name="normalizesAngles" classname="io.github.eggplants.findap.MotionTest" time="0.0"/>
+  <testcase name="headingIsUnknownWhenTopAndBackCancel" classname="io.github.eggplants.findap.MotionTest" time="0.0"/>
+  <testcase name="tracksStepsAndFindsWhereTheUserWas" classname="io.github.eggplants.findap.MotionTest" time="0.0"/>
+  <testcase name="headingOfAFlatPhoneIsWhereItsTopPoints" classname="io.github.eggplants.findap.MotionTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

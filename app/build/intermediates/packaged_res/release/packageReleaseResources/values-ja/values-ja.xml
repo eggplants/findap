@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="hunt_readings">
+        <item quantity="other">測定 %1$d 回</item>
+    </plurals>
+    <plurals name="hunt_steps">
+        <item quantity="other">%1$d 歩</item>
+    </plurals>
+    <string name="back">戻る</string>
+    <string name="band_channel">%1$s ch %2$d</string>
+    <string name="dbm">%1$d dBm</string>
+    <string name="hunt_age">%1$d 秒前</string>
+    <string name="hunt_colder">遠ざかっています</string>
+    <string name="hunt_estimate">アクセスポイントまで約 %1$.1f m（± %2$.1f m）</string>
+    <string name="hunt_flat_signal">電波強度の変化が %1$.0f dB しかありません。ありそうな場所に近づいたり離れたりして、もっと歩いてください。</string>
+    <string name="hunt_map_hint">上は開始時に向いていた方向です。一直線ではなく、L 字や輪を描くように歩いてください。</string>
+    <string name="hunt_need_more">歩き回ってください: 測定 %1$d / %2$d 回、範囲 %3$.1f / %4$.0f m</string>
+    <string name="hunt_not_seen">まだ受信していません</string>
+    <string name="hunt_reset">やり直す</string>
+    <string name="hunt_scale">目盛り: %1$d m</string>
+    <string name="hunt_sensors_missing">この端末には向きのセンサーがないため、地図で移動を追えません。電波強度だけを表示します。</string>
+    <string name="hunt_source_connected">接続中: 2 秒ごとに更新</string>
+    <string name="hunt_source_scan">スキャン: 数秒ごと</string>
+    <string name="hunt_source_scan_throttled">スキャン: 約 30 秒ごと</string>
+    <string name="hunt_steady">変化なし</string>
+    <string name="hunt_straight_line">一直線に歩いているため、左右どちらの側も当てはまります。向きを変えて、横に数 m 歩いてください。</string>
+    <string name="hunt_warmer">近づいています</string>
+    <string name="list_connected">接続中</string>
+    <string name="list_empty">アクセスポイントはまだ見つかっていません</string>
+    <string name="list_hidden_ssid">（非公開ネットワーク）</string>
+    <string name="list_scan_refused">スキャンの要求が拒否されたため、Android が持っている最新の結果を表示しています。</string>
+    <string name="list_seen_ago">%1$d 秒前</string>
+    <string name="location_off_body">位置情報がオフの間、Android は Wi-Fi のスキャン結果を返しません。</string>
+    <string name="location_off_title">位置情報がオフです</string>
+    <string name="open_settings">設定を開く</string>
+    <string name="permission_body">周囲のアクセスポイントは現在地を明かすため、Android は正確な位置情報を許可されたアプリにしかそれを渡しません。Findap はほかの目的には使わず、どこにも送信しません。</string>
+    <string name="permission_grant">許可する</string>
+    <string name="permission_title">位置情報の権限が必要です</string>
+    <string name="settings">設定</string>
+    <string name="settings_about">このアプリについて</string>
+    <string name="settings_keep_screen_on">探索中は画面をオンのままにする</string>
+    <string name="settings_licenses">オープンソースライセンス</string>
+    <string name="settings_step_length">歩幅</string>
+    <string name="settings_step_length_value">%1$.2f m</string>
+    <string name="settings_tracking">移動の追跡</string>
+    <string name="settings_version">バージョン</string>
+    <string name="throttle_body">Android はアプリのスキャンを 2 分間に 4 回までに制限するため、電波強度の更新は約 30 秒ごとになります。速く更新するには、開発者向けオプションの「Wi-Fi スキャン スロットリング」をオフにしてください。接続中のアクセスポイントは制限に関係なく 2 秒ごとに更新されます。</string>
+    <string name="throttle_open">開発者向けオプション</string>
+    <string name="throttle_title">スキャンが制限されています</string>
+    <string name="wifi_off_body">アクセスポイントをスキャンするには Wi-Fi をオンにしてください。</string>
+    <string name="wifi_off_title">Wi-Fi がオフです</string>
+    <string name="wifi_turn_on">オンにする</string>
+</resources>

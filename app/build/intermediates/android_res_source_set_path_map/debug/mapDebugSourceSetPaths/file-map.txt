@@ -1,0 +1,10 @@
+io.github.eggplants.findap.app-debug-0 /Users/eggplants/prog/findap/app/build/generated/aboutLibraries/debug/res
+io.github.eggplants.findap.app-pngs-1 /Users/eggplants/prog/findap/app/build/generated/res/pngs/debug
+io.github.eggplants.findap.app-updated_navigation_xml-2 /Users/eggplants/prog/findap/app/build/generated/updated_navigation_xml/debug
+io.github.eggplants.findap.app-debug-3 /Users/eggplants/prog/findap/app/build/intermediates/generated_locale_config_incremental_dir/debug/generateDebugLocaleConfig
+io.github.eggplants.findap.app-packageDebugResources-4 /Users/eggplants/prog/findap/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+io.github.eggplants.findap.app-packageDebugResources-5 /Users/eggplants/prog/findap/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+io.github.eggplants.findap.app-debug-6 /Users/eggplants/prog/findap/app/build/intermediates/merged_res/debug/mergeDebugResources
+io.github.eggplants.findap.app-debug-7 /Users/eggplants/prog/findap/app/src/debug/res
+io.github.eggplants.findap.app-main-8 /Users/eggplants/prog/findap/app/src/main/res
+gradleHome-0 /Users/eggplants/.gradle

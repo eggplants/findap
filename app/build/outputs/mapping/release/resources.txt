@@ -1,0 +1,487 @@
+attr:font:2130771982 reachable from int[] androidx.core.R$styleable.FontFamilyFont
+attr:fontProviderAuthority:2130771983 reachable from int[] androidx.core.R$styleable.FontFamily
+attr:fontProviderCerts:2130771984 reachable from int[] androidx.core.R$styleable.FontFamily
+attr:fontProviderFallbackQuery:2130771985 reachable from int[] androidx.core.R$styleable.FontFamily
+attr:fontProviderFetchStrategy:2130771986 reachable from int[] androidx.core.R$styleable.FontFamily
+attr:fontProviderFetchTimeout:2130771987 reachable from int[] androidx.core.R$styleable.FontFamily
+attr:fontProviderPackage:2130771988 reachable from int[] androidx.core.R$styleable.FontFamily
+attr:fontProviderQuery:2130771989 reachable from int[] androidx.core.R$styleable.FontFamily
+attr:fontProviderSystemFontFamily:2130771990 reachable from int[] androidx.core.R$styleable.FontFamily
+attr:fontStyle:2130771991 reachable from int[] androidx.core.R$styleable.FontFamilyFont
+attr:fontVariationSettings:2130771992 reachable from int[] androidx.core.R$styleable.FontFamilyFont
+attr:fontWeight:2130771993 reachable from int[] androidx.core.R$styleable.FontFamilyFont
+attr:mc3_background:2130771996 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_inverse_on_surface:2130771997 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_inverse_primary:2130771998 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_inverse_surface:2130771999 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_neutral_0:2130772000 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_10:2130772001 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_100:2130772002 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_20:2130772003 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_30:2130772004 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_40:2130772005 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_50:2130772006 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_60:2130772007 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_70:2130772008 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_80:2130772009 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_90:2130772010 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_95:2130772011 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_99:2130772012 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_0:2130772013 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_10:2130772014 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_100:2130772015 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_20:2130772016 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_30:2130772017 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_40:2130772018 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_50:2130772019 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_60:2130772020 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_70:2130772021 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_80:2130772022 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_90:2130772023 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_95:2130772024 reachable from style:mc3_palette:2131492878
+attr:mc3_neutral_variant_99:2130772025 reachable from style:mc3_palette:2131492878
+attr:mc3_on_background:2130772026 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_primary:2130772027 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_primary_container:2130772028 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_primary_fixed:2130772029 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_primary_fixed_variant:2130772030 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_secondary:2130772031 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_secondary_container:2130772032 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_secondary_fixed:2130772033 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_secondary_fixed_variant:2130772034 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_surface:2130772035 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_surface_variant:2130772036 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_tertiary:2130772037 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_tertiary_container:2130772038 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_tertiary_fixed:2130772039 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_on_tertiary_fixed_variant:2130772040 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_outline:2130772041 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_outline_variant:2130772042 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_primary:2130772043 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_primary_0:2130772044 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_10:2130772045 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_100:2130772046 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_20:2130772047 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_30:2130772048 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_40:2130772049 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_50:2130772050 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_60:2130772051 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_70:2130772052 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_80:2130772053 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_90:2130772054 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_95:2130772055 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_99:2130772056 reachable from style:mc3_palette:2131492878
+attr:mc3_primary_container:2130772057 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_primary_fixed:2130772058 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_primary_fixed_dim:2130772059 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_secondary:2130772060 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_secondary_0:2130772061 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_10:2130772062 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_100:2130772063 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_20:2130772064 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_30:2130772065 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_40:2130772066 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_50:2130772067 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_60:2130772068 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_70:2130772069 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_80:2130772070 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_90:2130772071 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_95:2130772072 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_99:2130772073 reachable from style:mc3_palette:2131492878
+attr:mc3_secondary_container:2130772074 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_secondary_fixed:2130772075 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_secondary_fixed_dim:2130772076 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_surface:2130772077 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_surface_bright:2130772078 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_surface_container:2130772079 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_surface_container_high:2130772080 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_surface_container_highest:2130772081 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_surface_container_low:2130772082 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_surface_container_lowest:2130772083 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_surface_dim:2130772084 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_surface_tint:2130772085 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_surface_variant:2130772086 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_tertiary:2130772087 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_tertiary_0:2130772088 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_10:2130772089 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_100:2130772090 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_20:2130772091 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_30:2130772092 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_40:2130772093 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_50:2130772094 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_60:2130772095 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_70:2130772096 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_80:2130772097 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_90:2130772098 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_95:2130772099 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_99:2130772100 reachable from style:mc3_palette:2131492878
+attr:mc3_tertiary_container:2130772101 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_tertiary_fixed:2130772102 reachable from style:mc3_dark_scheme:2131492876
+attr:mc3_tertiary_fixed_dim:2130772103 reachable from style:mc3_dark_scheme:2131492876
+attr:ttcIndex:2130772123 reachable from int[] androidx.core.R$styleable.FontFamilyFont
+color:background_dark:2130837506 reachable from style:Theme_Findap:2131492873
+color:icon_background:2130837509 reachable from res/mipmap-anydpi-v21/ic_launcher.xml
+color:icon_foreground:2130837510 reachable from res/drawable/ic_launcher_foreground.xml
+color:seed:2130837513 reachable from style:Theme_Findap:2131492873
+drawable:ic_launcher_foreground:2130968582 reachable from res/mipmap-anydpi-v21/ic_launcher.xml
+id:accessibility_action_clickable_span:2131034112 reachable from from dex
+id:accessibility_custom_action_0:2131034113 reachable from from dex
+id:accessibility_custom_action_1:2131034114 reachable from from dex
+id:accessibility_custom_action_10:2131034115 reachable from from dex
+id:accessibility_custom_action_11:2131034116 reachable from from dex
+id:accessibility_custom_action_12:2131034117 reachable from from dex
+id:accessibility_custom_action_13:2131034118 reachable from from dex
+id:accessibility_custom_action_14:2131034119 reachable from from dex
+id:accessibility_custom_action_15:2131034120 reachable from from dex
+id:accessibility_custom_action_16:2131034121 reachable from from dex
+id:accessibility_custom_action_17:2131034122 reachable from from dex
+id:accessibility_custom_action_18:2131034123 reachable from from dex
+id:accessibility_custom_action_19:2131034124 reachable from from dex
+id:accessibility_custom_action_2:2131034125 reachable from from dex
+id:accessibility_custom_action_20:2131034126 reachable from from dex
+id:accessibility_custom_action_21:2131034127 reachable from from dex
+id:accessibility_custom_action_22:2131034128 reachable from from dex
+id:accessibility_custom_action_23:2131034129 reachable from from dex
+id:accessibility_custom_action_24:2131034130 reachable from from dex
+id:accessibility_custom_action_25:2131034131 reachable from from dex
+id:accessibility_custom_action_26:2131034132 reachable from from dex
+id:accessibility_custom_action_27:2131034133 reachable from from dex
+id:accessibility_custom_action_28:2131034134 reachable from from dex
+id:accessibility_custom_action_29:2131034135 reachable from from dex
+id:accessibility_custom_action_3:2131034136 reachable from from dex
+id:accessibility_custom_action_30:2131034137 reachable from from dex
+id:accessibility_custom_action_31:2131034138 reachable from from dex
+id:accessibility_custom_action_4:2131034139 reachable from from dex
+id:accessibility_custom_action_5:2131034140 reachable from from dex
+id:accessibility_custom_action_6:2131034141 reachable from from dex
+id:accessibility_custom_action_7:2131034142 reachable from from dex
+id:accessibility_custom_action_8:2131034143 reachable from from dex
+id:accessibility_custom_action_9:2131034144 reachable from from dex
+id:androidx_compose_ui_view_compose_view_context:2131034154 reachable from from dex
+id:androidx_compose_ui_view_composition_context:2131034155 reachable from from dex
+id:auto_clear_focus_behavior_tag:2131034158 reachable from from dex
+id:compose_prefetch_scheduler:2131034162 reachable from from dex
+id:compose_view_saveable_id_tag:2131034163 reachable from from dex
+id:consume_window_insets_tag:2131034164 reachable from from dex
+id:hide_graphics_layer_in_inspector_tag:2131034170 reachable from from dex
+id:hide_in_inspector_tag:2131034172 reachable from from dex
+id:inspection_slot_table_set:2131034176 reachable from from dex
+id:is_pooling_container_tag:2131034177 reachable from from dex
+id:pooling_container_listener_holder_tag:2131034189 reachable from from dex
+id:report_drawn:2131034190 reachable from from dex
+id:tag_accessibility_actions:2131034195 reachable from from dex
+id:tag_accessibility_clickable_spans:2131034196 reachable from from dex
+id:tag_accessibility_heading:2131034197 reachable from from dex
+id:tag_accessibility_pane_title:2131034198 reachable from from dex
+id:tag_compat_insets_dispatch:2131034199 reachable from from dex
+id:tag_on_apply_window_listener:2131034200 reachable from from dex
+id:tag_screen_reader_focusable:2131034203 reachable from from dex
+id:tag_state_description:2131034204 reachable from from dex
+id:tag_system_bar_state_monitor:2131034205 reachable from int androidx.core.R$id.tag_system_bar_state_monitor
+id:tag_unhandled_key_event_manager:2131034207 reachable from from dex
+id:tag_unhandled_key_listeners:2131034208 reachable from from dex
+id:tag_window_insets_animation_callback:2131034209 reachable from from dex
+id:view_tree_disjoint_parent:2131034215 reachable from from dex
+id:view_tree_lifecycle_owner:2131034216 reachable from from dex
+id:view_tree_navigation_event_dispatcher_owner:2131034217 reachable from from dex
+id:view_tree_on_back_pressed_dispatcher_owner:2131034218 reachable from from dex
+id:view_tree_saved_state_registry_owner:2131034219 reachable from from dex
+id:view_tree_view_model_store_owner:2131034220 reachable from from dex
+id:wrapped_composition_tag:2131034221 reachable from from dex
+integer:m3c_window_layout_in_display_cutout_mode:2131099648 reachable from style:EdgeToEdgeFloatingDialogTheme:2131492865
+mipmap:ic_launcher:2131230720 reachable from AndroidManifest.xml
+mipmap:ic_launcher_round:2131230721 reachable from AndroidManifest.xml
+plurals:hunt_readings:2131296256 reachable from from dex
+plurals:hunt_steps:2131296257 reachable from from dex
+raw:aboutlibraries:2131361792 reachable from from dex
+string:androidx_startup:2131427330 reachable from from dex
+string:app_name:2131427331 reachable from AndroidManifest.xml
+string:back:2131427332 reachable from from dex
+string:band_channel:2131427333 reachable from from dex
+string:close_sheet:2131427342 reachable from from dex
+string:dbm:2131427343 reachable from from dex
+string:default_popup_window_title:2131427345 reachable from from dex
+string:hunt_age:2131427347 reachable from from dex
+string:hunt_colder:2131427348 reachable from from dex
+string:hunt_estimate:2131427349 reachable from from dex
+string:hunt_flat_signal:2131427350 reachable from from dex
+string:hunt_map_hint:2131427351 reachable from from dex
+string:hunt_need_more:2131427352 reachable from from dex
+string:hunt_not_seen:2131427353 reachable from from dex
+string:hunt_reset:2131427354 reachable from from dex
+string:hunt_scale:2131427355 reachable from from dex
+string:hunt_sensors_missing:2131427356 reachable from from dex
+string:hunt_source_connected:2131427357 reachable from from dex
+string:hunt_source_scan:2131427358 reachable from from dex
+string:hunt_source_scan_throttled:2131427359 reachable from from dex
+string:hunt_steady:2131427360 reachable from from dex
+string:hunt_straight_line:2131427361 reachable from from dex
+string:hunt_warmer:2131427362 reachable from from dex
+string:in_progress:2131427363 reachable from from dex
+string:indeterminate:2131427364 reachable from from dex
+string:list_connected:2131427365 reachable from from dex
+string:list_empty:2131427366 reachable from from dex
+string:list_hidden_ssid:2131427367 reachable from from dex
+string:list_scan_refused:2131427368 reachable from from dex
+string:list_seen_ago:2131427369 reachable from from dex
+string:location_off_body:2131427370 reachable from from dex
+string:location_off_title:2131427371 reachable from from dex
+string:m3c_bottom_sheet_collapse_description:2131427372 reachable from from dex
+string:m3c_bottom_sheet_dismiss_description:2131427373 reachable from from dex
+string:m3c_bottom_sheet_drag_handle_description:2131427374 reachable from from dex
+string:m3c_bottom_sheet_expand_description:2131427375 reachable from from dex
+string:m3c_bottom_sheet_pane_title:2131427376 reachable from from dex
+string:not_selected:2131427446 reachable from from dex
+string:open_settings:2131427447 reachable from from dex
+string:permission_body:2131427448 reachable from from dex
+string:permission_grant:2131427449 reachable from from dex
+string:permission_title:2131427450 reachable from from dex
+string:selected:2131427453 reachable from from dex
+string:settings:2131427454 reachable from from dex
+string:settings_about:2131427455 reachable from from dex
+string:settings_keep_screen_on:2131427456 reachable from from dex
+string:settings_licenses:2131427457 reachable from from dex
+string:settings_step_length:2131427458 reachable from from dex
+string:settings_step_length_value:2131427459 reachable from from dex
+string:settings_tracking:2131427460 reachable from from dex
+string:settings_version:2131427461 reachable from from dex
+string:state_empty:2131427463 reachable from from dex
+string:state_off:2131427464 reachable from from dex
+string:state_on:2131427465 reachable from from dex
+string:switch_role:2131427467 reachable from from dex
+string:tab:2131427468 reachable from from dex
+string:template_percent:2131427469 reachable from from dex
+string:throttle_body:2131427470 reachable from from dex
+string:throttle_open:2131427471 reachable from from dex
+string:throttle_title:2131427472 reachable from from dex
+string:tooltip_description:2131427473 reachable from from dex
+string:tooltip_label:2131427474 reachable from from dex
+string:wifi_off_body:2131427475 reachable from from dex
+string:wifi_off_title:2131427476 reachable from from dex
+string:wifi_turn_on:2131427477 reachable from from dex
+style:DialogWindowTheme:2131492864 reachable from from dex
+style:EdgeToEdgeFloatingDialogTheme:2131492865 reachable from style:EdgeToEdgeFloatingDialogWindowTheme:2131492866
+style:EdgeToEdgeFloatingDialogWindowTheme:2131492866 reachable from from dex
+style:FloatingDialogWindowTheme:2131492867 reachable from int androidx.compose.ui.R$style.FloatingDialogWindowTheme
+style:Theme_Findap:2131492873 reachable from AndroidManifest.xml
+style:mc3_dark_scheme:2131492876 reachable from from dex
+style:mc3_light_scheme:2131492877 reachable from from dex
+style:mc3_palette:2131492878 reachable from from dex
+xml:_generated_res_locale_config:2131623936 reachable from AndroidManifest.xml
+xml:backup_rules:2131623937 reachable from AndroidManifest.xml
+xml:data_extraction_rules:2131623938 reachable from AndroidManifest.xml
+attr:activityAction:2130771968 is not reachable.
+attr:activityName:2130771969 is not reachable.
+attr:alpha:2130771970 is not reachable.
+attr:alwaysExpand:2130771971 is not reachable.
+attr:animationBackgroundColor:2130771972 is not reachable.
+attr:clearTop:2130771973 is not reachable.
+attr:dragRangeMaxRatio:2130771974 is not reachable.
+attr:dragRangeMinRatio:2130771975 is not reachable.
+attr:embeddingDividerColor:2130771976 is not reachable.
+attr:embeddingDividerType:2130771977 is not reachable.
+attr:embeddingDividerWidthDp:2130771978 is not reachable.
+attr:finishPrimaryWithPlaceholder:2130771979 is not reachable.
+attr:finishPrimaryWithSecondary:2130771980 is not reachable.
+attr:finishSecondaryWithPrimary:2130771981 is not reachable.
+attr:font:2130771982 is not reachable.
+attr:fontProviderAuthority:2130771983 is not reachable.
+attr:fontProviderCerts:2130771984 is not reachable.
+attr:fontProviderFallbackQuery:2130771985 is not reachable.
+attr:fontProviderFetchStrategy:2130771986 is not reachable.
+attr:fontProviderFetchTimeout:2130771987 is not reachable.
+attr:fontProviderPackage:2130771988 is not reachable.
+attr:fontProviderQuery:2130771989 is not reachable.
+attr:fontProviderSystemFontFamily:2130771990 is not reachable.
+attr:fontStyle:2130771991 is not reachable.
+attr:fontVariationSettings:2130771992 is not reachable.
+attr:fontWeight:2130771993 is not reachable.
+attr:isDraggingToFullscreenAllowed:2130771994 is not reachable.
+attr:lStar:2130771995 is not reachable.
+attr:nestedScrollViewStyle:2130772104 is not reachable.
+attr:placeholderActivityName:2130772105 is not reachable.
+attr:primaryActivityName:2130772106 is not reachable.
+attr:queryPatterns:2130772107 is not reachable.
+attr:secondaryActivityAction:2130772108 is not reachable.
+attr:secondaryActivityName:2130772109 is not reachable.
+attr:shortcutMatchRequired:2130772110 is not reachable.
+attr:splitChangeAnimation:2130772111 is not reachable.
+attr:splitCloseAnimation:2130772112 is not reachable.
+attr:splitLayoutDirection:2130772113 is not reachable.
+attr:splitMaxAspectRatioInLandscape:2130772114 is not reachable.
+attr:splitMaxAspectRatioInPortrait:2130772115 is not reachable.
+attr:splitMinHeightDp:2130772116 is not reachable.
+attr:splitMinSmallestWidthDp:2130772117 is not reachable.
+attr:splitMinWidthDp:2130772118 is not reachable.
+attr:splitOpenAnimation:2130772119 is not reachable.
+attr:splitRatio:2130772120 is not reachable.
+attr:stickyPlaceholder:2130772121 is not reachable.
+attr:tag:2130772122 is not reachable.
+attr:ttcIndex:2130772123 is not reachable.
+color:androidx_core_ripple_material_light:2130837504 is not reachable.
+color:androidx_core_secondary_text_default_material_light:2130837505 is not reachable.
+color:call_notification_answer_color:2130837507 is not reachable.
+color:call_notification_decline_color:2130837508 is not reachable.
+color:notification_action_color_filter:2130837511 is not reachable.
+color:notification_icon_bg_color:2130837512 is not reachable.
+color:vector_tint_color:2130837514 is not reachable.
+color:vector_tint_theme_color:2130837515 is not reachable.
+dimen:compat_button_inset_horizontal_material:2130903040 is not reachable.
+dimen:compat_button_inset_vertical_material:2130903041 is not reachable.
+dimen:compat_button_padding_horizontal_material:2130903042 is not reachable.
+dimen:compat_button_padding_vertical_material:2130903043 is not reachable.
+dimen:compat_control_corner_material:2130903044 is not reachable.
+dimen:compat_notification_large_icon_max_height:2130903045 is not reachable.
+dimen:compat_notification_large_icon_max_width:2130903046 is not reachable.
+dimen:notification_action_icon_size:2130903047 is not reachable.
+dimen:notification_action_text_size:2130903048 is not reachable.
+dimen:notification_big_circle_margin:2130903049 is not reachable.
+dimen:notification_content_margin_start:2130903050 is not reachable.
+dimen:notification_large_icon_height:2130903051 is not reachable.
+dimen:notification_large_icon_width:2130903052 is not reachable.
+dimen:notification_main_column_padding_top:2130903053 is not reachable.
+dimen:notification_media_narrow_margin:2130903054 is not reachable.
+dimen:notification_right_icon_size:2130903055 is not reachable.
+dimen:notification_right_side_padding_top:2130903056 is not reachable.
+dimen:notification_small_icon_background_padding:2130903057 is not reachable.
+dimen:notification_small_icon_size_as_large:2130903058 is not reachable.
+dimen:notification_subtext_size:2130903059 is not reachable.
+dimen:notification_top_pad:2130903060 is not reachable.
+dimen:notification_top_pad_large_text:2130903061 is not reachable.
+drawable:ic_call_answer:2130968576 is not reachable.
+drawable:ic_call_answer_low:2130968577 is not reachable.
+drawable:ic_call_answer_video:2130968578 is not reachable.
+drawable:ic_call_answer_video_low:2130968579 is not reachable.
+drawable:ic_call_decline:2130968580 is not reachable.
+drawable:ic_call_decline_low:2130968581 is not reachable.
+drawable:notification_action_background:2130968583 is not reachable.
+drawable:notification_bg:2130968584 is not reachable.
+drawable:notification_bg_low:2130968585 is not reachable.
+drawable:notification_bg_low_normal:2130968586 is not reachable.
+drawable:notification_bg_low_pressed:2130968587 is not reachable.
+drawable:notification_bg_normal:2130968588 is not reachable.
+drawable:notification_bg_normal_pressed:2130968589 is not reachable.
+drawable:notification_icon_background:2130968590 is not reachable.
+drawable:notification_oversize_large_icon_bg:2130968591 is not reachable.
+drawable:notification_template_icon_bg:2130968592 is not reachable.
+drawable:notification_template_icon_low_bg:2130968593 is not reachable.
+drawable:notification_tile_bg:2130968594 is not reachable.
+drawable:notify_panel_notification_icon_bg:2130968595 is not reachable.
+integer:status_bar_notification_info_maxnum:2131099649 is not reachable.
+layout:custom_dialog:2131165184 is not reachable.
+layout:ime_base_split_test_activity:2131165185 is not reachable.
+layout:ime_secondary_split_test_activity:2131165186 is not reachable.
+layout:notification_action:2131165187 is not reachable.
+layout:notification_action_tombstone:2131165188 is not reachable.
+layout:notification_template_custom_big:2131165189 is not reachable.
+layout:notification_template_icon_group:2131165190 is not reachable.
+layout:notification_template_part_chronometer:2131165191 is not reachable.
+layout:notification_template_part_time:2131165192 is not reachable.
+string:androidx_compose_foundation_autofill:2131427328 is not reachable.
+string:androidx_compose_ui_autofill:2131427329 is not reachable.
+string:call_notification_answer_action:2131427334 is not reachable.
+string:call_notification_answer_video_action:2131427335 is not reachable.
+string:call_notification_decline_action:2131427336 is not reachable.
+string:call_notification_hang_up_action:2131427337 is not reachable.
+string:call_notification_incoming_text:2131427338 is not reachable.
+string:call_notification_ongoing_text:2131427339 is not reachable.
+string:call_notification_screening_text:2131427340 is not reachable.
+string:close_drawer:2131427341 is not reachable.
+string:default_error_message:2131427344 is not reachable.
+string:dropdown_menu:2131427346 is not reachable.
+string:m3c_button_group_more_options:2131427377 is not reachable.
+string:m3c_date_input_headline:2131427378 is not reachable.
+string:m3c_date_input_headline_description:2131427379 is not reachable.
+string:m3c_date_input_invalid_for_pattern:2131427380 is not reachable.
+string:m3c_date_input_invalid_not_allowed:2131427381 is not reachable.
+string:m3c_date_input_invalid_year_range:2131427382 is not reachable.
+string:m3c_date_input_label:2131427383 is not reachable.
+string:m3c_date_input_no_input_description:2131427384 is not reachable.
+string:m3c_date_input_title:2131427385 is not reachable.
+string:m3c_date_picker_headline:2131427386 is not reachable.
+string:m3c_date_picker_headline_description:2131427387 is not reachable.
+string:m3c_date_picker_navigate_to_year_description:2131427388 is not reachable.
+string:m3c_date_picker_no_selection_description:2131427389 is not reachable.
+string:m3c_date_picker_scroll_to_earlier_years:2131427390 is not reachable.
+string:m3c_date_picker_scroll_to_later_years:2131427391 is not reachable.
+string:m3c_date_picker_switch_to_calendar_mode:2131427392 is not reachable.
+string:m3c_date_picker_switch_to_day_selection:2131427393 is not reachable.
+string:m3c_date_picker_switch_to_input_mode:2131427394 is not reachable.
+string:m3c_date_picker_switch_to_next_month:2131427395 is not reachable.
+string:m3c_date_picker_switch_to_previous_month:2131427396 is not reachable.
+string:m3c_date_picker_switch_to_year_selection:2131427397 is not reachable.
+string:m3c_date_picker_title:2131427398 is not reachable.
+string:m3c_date_picker_today_description:2131427399 is not reachable.
+string:m3c_date_picker_year_picker_pane_title:2131427400 is not reachable.
+string:m3c_date_range_input_invalid_range_input:2131427401 is not reachable.
+string:m3c_date_range_input_title:2131427402 is not reachable.
+string:m3c_date_range_picker_day_in_range:2131427403 is not reachable.
+string:m3c_date_range_picker_end_headline:2131427404 is not reachable.
+string:m3c_date_range_picker_scroll_to_next_month:2131427405 is not reachable.
+string:m3c_date_range_picker_scroll_to_previous_month:2131427406 is not reachable.
+string:m3c_date_range_picker_start_headline:2131427407 is not reachable.
+string:m3c_date_range_picker_title:2131427408 is not reachable.
+string:m3c_dialog:2131427409 is not reachable.
+string:m3c_dropdown_menu_collapsed:2131427410 is not reachable.
+string:m3c_dropdown_menu_expanded:2131427411 is not reachable.
+string:m3c_dropdown_menu_toggle:2131427412 is not reachable.
+string:m3c_floating_toolbar_collapse:2131427413 is not reachable.
+string:m3c_floating_toolbar_expand:2131427414 is not reachable.
+string:m3c_floating_toolbar_more_options:2131427415 is not reachable.
+string:m3c_search_bar_search:2131427416 is not reachable.
+string:m3c_snackbar_dismiss:2131427417 is not reachable.
+string:m3c_snackbar_pane_title:2131427418 is not reachable.
+string:m3c_suggestions_available:2131427419 is not reachable.
+string:m3c_time_input_dialog_title:2131427420 is not reachable.
+string:m3c_time_picker_am:2131427421 is not reachable.
+string:m3c_time_picker_dialog_title:2131427422 is not reachable.
+string:m3c_time_picker_hour:2131427423 is not reachable.
+string:m3c_time_picker_hour_24h_suffix:2131427424 is not reachable.
+string:m3c_time_picker_hour_error:2131427425 is not reachable.
+string:m3c_time_picker_hour_error_24h:2131427426 is not reachable.
+string:m3c_time_picker_hour_selection:2131427427 is not reachable.
+string:m3c_time_picker_hour_suffix:2131427428 is not reachable.
+string:m3c_time_picker_hour_text_field:2131427429 is not reachable.
+string:m3c_time_picker_minute:2131427430 is not reachable.
+string:m3c_time_picker_minute_error:2131427431 is not reachable.
+string:m3c_time_picker_minute_selection:2131427432 is not reachable.
+string:m3c_time_picker_minute_suffix:2131427433 is not reachable.
+string:m3c_time_picker_minute_text_field:2131427434 is not reachable.
+string:m3c_time_picker_period_toggle_description:2131427435 is not reachable.
+string:m3c_time_picker_pm:2131427436 is not reachable.
+string:m3c_time_picker_toggle_keyboard:2131427437 is not reachable.
+string:m3c_time_picker_toggle_scroll:2131427438 is not reachable.
+string:m3c_time_picker_toggle_touch:2131427439 is not reachable.
+string:m3c_time_scroll_dialog_title:2131427440 is not reachable.
+string:m3c_tooltip_long_press_label:2131427441 is not reachable.
+string:m3c_tooltip_pane_description:2131427442 is not reachable.
+string:m3c_wide_navigation_rail_close_rail:2131427443 is not reachable.
+string:m3c_wide_navigation_rail_pane_title:2131427444 is not reachable.
+string:navigation_menu:2131427445 is not reachable.
+string:range_end:2131427451 is not reachable.
+string:range_start:2131427452 is not reachable.
+string:snackbar_pane_title:2131427462 is not reachable.
+string:status_bar_notification_info_overflow:2131427466 is not reachable.
+style:FloatingDialogWindowTheme:2131492867 is not reachable.
+style:TextAppearance_Compat_Notification:2131492868 is not reachable.
+style:TextAppearance_Compat_Notification_Info:2131492869 is not reachable.
+style:TextAppearance_Compat_Notification_Line2:2131492870 is not reachable.
+style:TextAppearance_Compat_Notification_Time:2131492871 is not reachable.
+style:TextAppearance_Compat_Notification_Title:2131492872 is not reachable.
+style:Widget_Compat_NotificationActionContainer:2131492874 is not reachable.
+style:Widget_Compat_NotificationActionText:2131492875 is not reachable.
+styleable:ActivityFilter:2131558400 is not reachable.
+styleable:ActivityRule:2131558401 is not reachable.
+styleable:Capability:2131558402 is not reachable.
+styleable:ColorStateListItem:2131558403 is not reachable.
+styleable:DividerAttributes:2131558404 is not reachable.
+styleable:FontFamily:2131558405 is not reachable.
+styleable:FontFamilyFont:2131558406 is not reachable.
+styleable:FontFamilyProviderFallback:2131558407 is not reachable.
+styleable:GradientColor:2131558408 is not reachable.
+styleable:GradientColorItem:2131558409 is not reachable.
+styleable:SplitPairFilter:2131558410 is not reachable.
+styleable:SplitPairRule:2131558411 is not reachable.
+styleable:SplitPlaceholderRule:2131558412 is not reachable.
+styleable:mc3_palette:2131558413 is not reachable.
+styleable:mc3_scheme:2131558414 is not reachable.

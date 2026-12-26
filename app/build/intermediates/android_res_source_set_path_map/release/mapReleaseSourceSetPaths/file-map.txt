@@ -1,0 +1,11 @@
+io.github.eggplants.findap.app-release-0 /Users/eggplants/prog/findap/app/build/generated/aboutLibraries/release/res
+io.github.eggplants.findap.app-pngs-1 /Users/eggplants/prog/findap/app/build/generated/res/pngs/release
+io.github.eggplants.findap.app-updated_navigation_xml-2 /Users/eggplants/prog/findap/app/build/generated/updated_navigation_xml/release
+io.github.eggplants.findap.app-release-3 /Users/eggplants/prog/findap/app/build/intermediates/generated_locale_config_incremental_dir/release/generateReleaseLocaleConfig
+io.github.eggplants.findap.app-packageReleaseResources-4 /Users/eggplants/prog/findap/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+io.github.eggplants.findap.app-packageReleaseResources-5 /Users/eggplants/prog/findap/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+io.github.eggplants.findap.app-merged-not-compiled-resources-6 /Users/eggplants/prog/findap/app/build/intermediates/merged-not-compiled-resources/release
+io.github.eggplants.findap.app-release-7 /Users/eggplants/prog/findap/app/build/intermediates/merged_res/release/mergeReleaseResources
+io.github.eggplants.findap.app-main-8 /Users/eggplants/prog/findap/app/src/main/res
+io.github.eggplants.findap.app-release-9 /Users/eggplants/prog/findap/app/src/release/res
+gradleHome-0 /Users/eggplants/.gradle

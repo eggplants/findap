@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.eggplants.findap.ApLocatorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-25T23:46:36.268Z" hostname="harunas-MacBook-Pro.local" time="0.026">
+  <properties/>
+  <testcase name="theLikeliestCellIsNearTheEstimate" classname="io.github.eggplants.findap.ApLocatorTest" time="0.009"/>
+  <testcase name="needsTheSignalToChange" classname="io.github.eggplants.findap.ApLocatorTest" time="0.0"/>
+  <testcase name="needsEnoughReadings" classname="io.github.eggplants.findap.ApLocatorTest" time="0.0"/>
+  <testcase name="findsTheAccessPointWithoutNoise" classname="io.github.eggplants.findap.ApLocatorTest" time="0.012"/>
+  <testcase name="needsMoreThanAStraightLine" classname="io.github.eggplants.findap.ApLocatorTest" time="0.0"/>
+  <testcase name="findsTheAccessPointWithNoise" classname="io.github.eggplants.findap.ApLocatorTest" time="0.005"/>
+  <testcase name="needsReadingsSpreadOut" classname="io.github.eggplants.findap.ApLocatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

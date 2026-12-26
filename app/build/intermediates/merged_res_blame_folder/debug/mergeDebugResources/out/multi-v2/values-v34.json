@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "io.github.eggplants.findap.app-mergeDebugResources-39:/values-v34/values-v34.xml",
+            "map": [
+                {
+                    "source": "/Users/eggplants/.gradle/caches/9.9.2/transforms/dde40d19c9d9029c313e062392774d5d/transformed/material3/res/values-v34/values-v34.xml",
+                    "from": {
+                        "startLines": "2,47",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,4020",
+                        "endLines": "46,91",
+                        "endColumns": "12,12",
+                        "endOffsets": "4015,8006"
+                    }
+                }
+            ]
+        }
+    ]
+}

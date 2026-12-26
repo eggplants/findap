@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Three Wi-Fi arcs over a dot inside a target ring: looking for an access point. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/icon_foreground"
+        android:strokeWidth="3"
+        android:pathData="M54,30a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/icon_foreground"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M40,52a20,20 0,0 1,28 0M45,57a13,13 0,0 1,18 0M49.5,61.5a6.5,6.5 0,0 1,9 0" />
+    <path
+        android:fillColor="@color/icon_foreground"
+        android:pathData="M54,64a3,3 0,1 1,0 6a3,3 0,1 1,0 -6z" />
+</vector>

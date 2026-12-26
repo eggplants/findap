@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.5.3" type="partial_results">
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.settings.APPLICATION_DETAILS_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/io/github/eggplants/findap/ui/list/StatusCards.kt"
+                            line="80"
+                            column="29"
+                            startOffset="3463"
+                            endLine="83"
+                            endColumn="30"
+                            endOffset="3663"/>
+                    </map>
+                    <map id="android.settings.SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/io/github/eggplants/findap/ui/list/StatusCards.kt"
+                            line="66"
+                            column="50"
+                            startOffset="2897"
+                            endLine="66"
+                            endColumn="82"
+                            endOffset="2929"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="io.github.eggplants.findap.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="color[icon_foreground(U),icon_background(U),seed(U),background_dark(U)],drawable[ic_launcher_foreground(U)],mipmap[ic_launcher(U),ic_launcher_round(U)],plurals[hunt_steps(U),hunt_readings(U)],raw[aboutlibraries(R)],string[app_name(U),back(U),settings(U),open_settings(U),list_empty(U),list_hidden_ssid(U),list_connected(U),list_seen_ago(U),list_scan_refused(U),band_channel(U),dbm(U),permission_title(U),permission_body(U),permission_grant(U),location_off_title(U),location_off_body(U),wifi_off_title(U),wifi_off_body(U),wifi_turn_on(U),throttle_title(U),throttle_body(U),throttle_open(U),hunt_reset(U),hunt_not_seen(U),hunt_age(U),hunt_warmer(U),hunt_colder(U),hunt_steady(U),hunt_source_connected(U),hunt_source_scan_throttled(U),hunt_source_scan(U),hunt_need_more(U),hunt_straight_line(U),hunt_flat_signal(U),hunt_estimate(U),hunt_scale(U),hunt_map_hint(U),hunt_sensors_missing(U),settings_tracking(U),settings_step_length(U),settings_step_length_value(U),settings_keep_screen_on(U),settings_about(U),settings_version(U),settings_licenses(U)],style[Theme_Findap(U)],xml[data_extraction_rules(U),backup_rules(U)];4^0,5^1^4,6^1^4,37^2^3;;;"/>
+    </map>
+
+</incidents>

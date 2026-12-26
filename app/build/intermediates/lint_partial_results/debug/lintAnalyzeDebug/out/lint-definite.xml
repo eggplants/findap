@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.5.3" type="incidents">
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 9.9.2 is available: 9.9.4">
+        <fix-replace
+            description="Update to 9.9.4"
+            oldString="9.9.2"
+            replacement="9.9.4"
+            priority="0"/>
+        <location
+            file="$HOME/prog/findap/gradle/wrapper/gradle-wrapper.properties"
+            line="4"
+            column="17"
+            startOffset="168"
+            endLine="4"
+            endColumn="80"
+            endOffset="231"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.19.1 is available: 1.20.0">
+        <fix-replace
+            description="Change to 1.20.0"
+            family="Update versions"
+            oldString="1.19.1"
+            replacement="1.20.0"
+            priority="0"/>
+        <location
+            file="$HOME/prog/findap/gradle/libs.versions.toml"
+            line="5"
+            column="11"
+            startOffset="79"
+            endLine="5"
+            endColumn="19"
+            endOffset="87"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.activity:activity-compose than 1.13.0 is available: 1.13.1">
+        <fix-replace
+            description="Change to 1.13.1"
+            family="Update versions"
+            oldString="1.13.0"
+            replacement="1.13.1"
+            priority="0"/>
+        <location
+            file="$HOME/prog/findap/gradle/libs.versions.toml"
+            line="6"
+            column="19"
+            startOffset="106"
+            endLine="6"
+            endColumn="27"
+            endOffset="114"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.compose:compose-bom than 2026.11.01 is available: 2026.12.00">
+        <fix-replace
+            description="Change to 2026.12.00"
+            family="Update versions"
+            oldString="2026.11.01"
+            replacement="2026.12.00"
+            priority="0"/>
+        <location
+            file="$HOME/prog/findap/gradle/libs.versions.toml"
+            line="7"
+            column="14"
+            startOffset="128"
+            endLine="7"
+            endColumn="26"
+            endOffset="140"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.11.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.11.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/prog/findap/gradle/libs.versions.toml"
+            line="8"
+            column="13"
+            startOffset="153"
+            endLine="8"
+            endColumn="21"
+            endOffset="161"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.11.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.11.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/prog/findap/gradle/libs.versions.toml"
+            line="8"
+            column="13"
+            startOffset="153"
+            endLine="8"
+            endColumn="21"
+            endOffset="161"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.plugin.compose than 2.4.21 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.4.21"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="$HOME/prog/findap/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="34"
+            endLine="3"
+            endColumn="18"
+            endOffset="42"/>
+    </incident>
+
+</incidents>
