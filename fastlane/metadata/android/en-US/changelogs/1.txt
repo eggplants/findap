@@ -1,0 +1,4 @@
+First release:
+- List the access points around, strongest first, with their BSSID, band and channel
+- Follow one access point's signal while you walk, with your walk on a map by dead reckoning
+- Estimate where the access point is from the readings along the walk

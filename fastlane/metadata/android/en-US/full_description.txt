@@ -1,0 +1,24 @@
+<p>Findap finds where a Wi-Fi access point is. Pick one from the scan, walk around, and Findap works out its place from how its signal changes along your path.</p>
+
+<p><b>Access points</b></p>
+<ul>
+<li>Every access point the scans hear, strongest first, with its BSSID, band and channel.</li>
+<li>A network with several access points (one per band, or the nodes of a mesh) lists each of them, so you can look for the one you mean.</li>
+</ul>
+
+<p><b>Search</b></p>
+<ul>
+<li>The access point's signal now, whether it is getting stronger or weaker, and its history.</li>
+<li>Your walk on a map, by dead reckoning: steps from the accelerometer and the heading from the gyroscope. It works indoors, where GPS does not, and needs no network.</li>
+<li>Every reading is placed where you were when the access point was heard, and the path loss model fitted to them shows where the access point is likely to be, how far it is and how sure that is.</li>
+<li>When the readings cannot tell yet (too few, all on a straight line, or a signal that hardly changes), Findap says how to walk instead of guessing.</li>
+</ul>
+
+<p><b>Good to know</b></p>
+<ul>
+<li>Android shows Wi-Fi scan results only to apps allowed to use the precise location, and only while location is on. Findap uses it for nothing else and has no network access.</li>
+<li>Android lets an app scan only 4 times in 2 minutes, so the signal updates about every 30 seconds. Turn off "Wi-Fi scan throttling" in the developer options for an update every few seconds. The access point you are connected to updates every 2 seconds anyway.</li>
+<li>Wi-Fi signals wander with the way you hold the phone, your body and the walls: expect "this room" or "within a few metres", not the exact spot.</li>
+</ul>
+
+<p>English and Japanese UI, light and dark themes, and dynamic color.</p>
