@@ -1,0 +1,75 @@
+name: release
+
+on:
+  push:
+    tags: ["v[0-9]+.[0-9]+.[0-9]+-[0-9]+"]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  MISE_EXPERIMENTAL: true
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The version is read from the tags with git describe.
+          fetch-depth: 0
+      - uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.gradle
+          key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*', 'gradle/libs.versions.toml', 'gradle/wrapper/gradle-wrapper.properties') }}
+          restore-keys: ${{ runner.os }}-gradle-
+      - name: Check the tag
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+-[0-9]+$ ]] || {
+            echo "::error::$TAG is not v<versionName>-<versionCode>"
+            exit 1
+          }
+      - name: Decode the release key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.FINDAP_KEYSTORE_BASE64 }}
+        run: |
+          [[ -n "$KEYSTORE_BASE64" ]] || {
+            echo "::error::The FINDAP_KEYSTORE_BASE64 secret is not set"
+            exit 1
+          }
+          # Outside the checkout, so git describe does not report -dirty.
+          echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
+          echo "FINDAP_KEYSTORE_FILE=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
+      - name: Build
+        env:
+          FINDAP_KEYSTORE_PASSWORD: ${{ secrets.FINDAP_KEYSTORE_PASSWORD }}
+          FINDAP_KEY_ALIAS: ${{ secrets.FINDAP_KEY_ALIAS }}
+          FINDAP_KEY_PASSWORD: ${{ secrets.FINDAP_KEY_PASSWORD }}
+        run: ./gradlew test assembleRelease
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          version="${TAG#v}"
+          version="${version%-*}"
+          apk="findap-$version.apk"
+          cp app/build/outputs/apk/release/app-release.apk "$apk"
+          sha256sum "$apk" > SHA256SUMS
+          # R8's mapping, to read the stack traces of this obfuscated build (retrace).
+          mapping="findap-$version-mapping.txt.gz"
+          gzip -9c app/build/outputs/mapping/release/mapping.txt > "$mapping"
+          gh release create "$TAG" "$apk" SHA256SUMS "$mapping" \
+            --title "$TAG" --generate-notes --verify-tag
+      - if: always()
+        run: rm -f "$RUNNER_TEMP/release.jks"
