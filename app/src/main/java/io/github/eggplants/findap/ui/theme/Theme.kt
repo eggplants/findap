@@ -8,13 +8,20 @@ import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 
-/** Material 3, in the wallpaper's colours where Android has them (12 and later). */
+/**
+ * Material 3, in the wallpaper's colours where Android has them (12 and later) and [dynamicColor]
+ * allows; the store screenshots turn it off to look the same everywhere.
+ */
 @Composable
-fun FindapTheme(darkTheme: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
+fun FindapTheme(
+    darkTheme: Boolean = isSystemInDarkTheme(),
+    dynamicColor: Boolean = true,
+    content: @Composable () -> Unit,
+) {
     val context = LocalContext.current
     val colors =
         when {
-            Build.VERSION.SDK_INT >= Build.VERSION_CODES.S ->
+            dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S ->
                 if (darkTheme) {
                     dynamicDarkColorScheme(context)
                 } else {

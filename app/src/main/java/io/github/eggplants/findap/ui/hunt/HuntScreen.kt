@@ -41,6 +41,7 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleStartEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -80,7 +81,37 @@ fun HuntScreen(container: AppContainer, bssid: String, hunt: Int, onBack: () -> 
             onDispose { view.keepScreenOn = false }
         }
     }
+    // Ticks so that the age of the last reading counts up between readings.
+    var now by remember { mutableLongStateOf(SystemClock.elapsedRealtime()) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            now = SystemClock.elapsedRealtime()
+            delay(1_000)
+        }
+    }
+    HuntContent(
+        bssid,
+        state,
+        estimate,
+        model.motionAvailable,
+        now,
+        onBack = onBack,
+        onReset = model::reset,
+    )
+}
 
+/** The hunt as it is drawn, from its state alone; [nowMs] is elapsedRealtime. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun HuntContent(
+    bssid: String,
+    state: HuntState,
+    estimate: LocateResult?,
+    motionAvailable: Boolean,
+    nowMs: Long,
+    onBack: () -> Unit,
+    onReset: () -> Unit,
+) {
     Scaffold(
         topBar = {
             TopAppBar(
@@ -104,7 +135,7 @@ fun HuntScreen(container: AppContainer, bssid: String, hunt: Int, onBack: () -> 
                     }
                 },
                 actions = {
-                    IconButton(onClick = model::reset) {
+                    IconButton(onClick = onReset) {
                         Icon(Icons.Default.RestartAlt, stringResource(R.string.hunt_reset))
                     }
                 },
@@ -115,7 +146,7 @@ fun HuntScreen(container: AppContainer, bssid: String, hunt: Int, onBack: () -> 
             Modifier.fillMaxSize().padding(padding).padding(horizontal = 16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            SignalCard(state)
+            SignalCard(state, nowMs)
             Card(Modifier.fillMaxWidth().weight(1f)) {
                 HuntMap(
                     state.path,
@@ -128,7 +159,7 @@ fun HuntScreen(container: AppContainer, bssid: String, hunt: Int, onBack: () -> 
             EstimateText(estimate, state)
             Text(
                 stringResource(
-                    if (model.motionAvailable) {
+                    if (motionAvailable) {
                         R.string.hunt_map_hint
                     } else {
                         R.string.hunt_sensors_missing
@@ -143,15 +174,7 @@ fun HuntScreen(container: AppContainer, bssid: String, hunt: Int, onBack: () -> 
 }
 
 @Composable
-private fun SignalCard(state: HuntState) {
-    // Ticks so that the age of the last reading counts up between readings.
-    var now by remember { mutableLongStateOf(SystemClock.elapsedRealtime()) }
-    LaunchedEffect(Unit) {
-        while (true) {
-            now = SystemClock.elapsedRealtime()
-            delay(1_000)
-        }
-    }
+private fun SignalCard(state: HuntState, now: Long) {
     val latest = state.latest
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp)) {
@@ -192,7 +215,9 @@ private fun SignalCard(state: HuntState) {
                             else -> R.string.hunt_source_scan
                         },
                     ),
+                    Modifier.weight(1f).padding(start = 8.dp),
                     style = MaterialTheme.typography.labelMedium,
+                    textAlign = TextAlign.End,
                 )
             }
             Sparkline(state.measurements, Modifier.fillMaxWidth().height(48.dp))

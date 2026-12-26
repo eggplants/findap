@@ -54,6 +54,25 @@ fun ApListScreen(scanner: WifiScanner, onSelect: (AccessPoint) -> Unit, onSettin
         scans.collectAsStateWithLifecycle(
             ScanSnapshot(scanner.status(), emptyList(), null, null),
         )
+    ApListContent(
+        snapshot,
+        SystemClock.elapsedRealtime(),
+        onSelect,
+        onSettings,
+        onPermissionResult = { generation++ },
+    )
+}
+
+/** The list as it is drawn, from a snapshot alone; [nowMs] is elapsedRealtime. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun ApListContent(
+    snapshot: ScanSnapshot,
+    nowMs: Long,
+    onSelect: (AccessPoint) -> Unit,
+    onSettings: () -> Unit,
+    onPermissionResult: () -> Unit,
+) {
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
 
     Scaffold(
@@ -70,7 +89,6 @@ fun ApListScreen(scanner: WifiScanner, onSelect: (AccessPoint) -> Unit, onSettin
             )
         },
     ) { padding ->
-        val now = SystemClock.elapsedRealtime()
         // A BSSID may come twice, from scans of two bands at once; LazyColumn's keys must not.
         val aps =
             snapshot.results
@@ -87,7 +105,7 @@ fun ApListScreen(scanner: WifiScanner, onSelect: (AccessPoint) -> Unit, onSettin
                 }
                 StatusCards(
                     snapshot.status,
-                    onPermissionResult = { generation++ },
+                    onPermissionResult = onPermissionResult,
                     Modifier.padding(16.dp),
                 )
                 if (
@@ -116,7 +134,7 @@ fun ApListScreen(scanner: WifiScanner, onSelect: (AccessPoint) -> Unit, onSettin
                 ApItem(
                     ap,
                     connected = ap.bssid == snapshot.connectedBssid,
-                    ageSeconds = ((now - ap.timestampMicros / 1000) / 1000).toInt(),
+                    ageSeconds = ((nowMs - ap.timestampMicros / 1000) / 1000).toInt(),
                     onClick = { onSelect(ap) },
                 )
             }
