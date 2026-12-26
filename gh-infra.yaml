@@ -5,6 +5,7 @@ metadata:
   owner: eggplants
 spec:
   description: An Android app that finds where a Wi-Fi access point is, from its signal along your walk
+  homepage: https://egpl.dev/findap/
   visibility: public
   archived: false
   topics:
@@ -78,6 +79,9 @@ spec:
     squash_merge_commit_message: COMMIT_MESSAGES
     merge_commit_title: MERGE_MESSAGE
     merge_commit_message: PR_TITLE
+  # The README and the F-Droid repository, deployed by .github/workflows/pages.yml.
+  pages:
+    build_type: workflow
   release_immutability: true
   security:
     vulnerability_alerts: true
