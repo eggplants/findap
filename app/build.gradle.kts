@@ -81,10 +81,29 @@ android {
         compose = true
         buildConfig = true
     }
+    testOptions {
+        // Robolectric reads the app's resources for the store screenshots.
+        unitTests.isIncludeAndroidResources = true
+    }
     androidResources {
         // Lists the languages with values-xx/ for the system's per-app language settings
         // (Android 13+); res/resources.properties names what plain values/ is in.
         generateLocaleConfig = true
+    }
+}
+
+// The store listing's icon and screenshots (src/test/.../screenshots/) are drawn by Robolectric
+// and written into fastlane/ by `mise run screenshots`, which passes -Pfindap.screenshots. Other
+// test runs leave them out: they are slow, and Robolectric downloads an Android image for them.
+val screenshots = providers.gradleProperty("findap.screenshots").isPresent
+
+tasks.withType<Test>().configureEach {
+    if (screenshots) {
+        systemProperty("roborazzi.test.record", "true")
+        // Draws elevation shadows as a device does.
+        systemProperty("robolectric.pixelCopyRenderMode", "hardware")
+    } else {
+        exclude("**/screenshots/**")
     }
 }
 
@@ -108,5 +127,12 @@ dependencies {
     // The license screen for the Maven dependencies.
     implementation(libs.aboutlibraries.compose.m3)
     debugImplementation(libs.androidx.compose.ui.tooling)
+    // The activity the screenshot tests draw in; debug builds only.
+    debugImplementation(libs.androidx.compose.ui.test.manifest)
     testImplementation(libs.junit)
+    testImplementation(platform(libs.androidx.compose.bom))
+    testImplementation(libs.androidx.compose.ui.test.junit4)
+    testImplementation(libs.robolectric)
+    testImplementation(libs.roborazzi)
+    testImplementation(libs.roborazzi.compose)
 }

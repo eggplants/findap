@@ -31,6 +31,10 @@ env._.file = ".env"
 description = "Run JVM unit tests"
 run = "./gradlew test"
 
+[tasks.screenshots]
+description = "Draw the store icon and screenshots into fastlane/metadata/android/en-US/images/"
+run = "./gradlew testDebugUnitTest -Pfindap.screenshots --tests 'io.github.eggplants.findap.screenshots.*'"
+
 [tasks.format]
 description = "Format Kotlin sources with ktlint, then ktfmt"
 alias = "fmt"
