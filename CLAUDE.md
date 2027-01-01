@@ -84,7 +84,7 @@ As in godlo and maydo: `versionName` / `versionCode` come from the latest
 the code by hand on every tag. CI (`.github/workflows/ci.yml`) runs `mise run ci` on pushes to
 `master`, tags and PRs. Pushing such a tag runs `.github/workflows/release.yml`, which signs with
 the `FINDAP_*` secrets and attaches `findap-<version>.apk`. Actions are pinned to full commit
-SHAs (`mise run pin`). Dependencies must stay free software: no Google Play services or
+SHAs (`pinact run`). Dependencies must stay free software: no Google Play services or
 Firebase (the license list is AboutLibraries). The GitHub repository's settings (description,
 homepage, topics, labels, merging, security, Actions, Pages) are in `gh-infra.yaml`, applied
 with `gh infra apply` (the `babarot/gh-infra` extension).
